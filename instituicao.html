@@ -1,0 +1,349 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Instituição | InterMatch</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="instituicao.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+
+            <a href="index.html" class="logo">
+                <img
+                    src="https://staticcontent.experimento.com.br/images/icon_apple_touch.svg"
+                    alt="IdiomasMatch"
+                    class="logo-img"
+                >
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Abrir menu"
+                aria-expanded="false"
+                type="button"
+            >
+                ☰
+            </button>
+
+            <nav class="nav" id="nav">
+                <a href="index.html#instituicoes">Instituições</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- BANNER DA INSTITUIÇÃO -->
+        <section class="institution-banner">
+            <div class="container">
+
+                <a href="index.html#instituicoes" class="back-link">
+                    ← Voltar para instituições
+                </a>
+
+                <div class="institution-header">
+                    <div class="institution-main">
+
+                        <div
+                            class="institution-logo-large"
+                            id="institutionLogo"
+                        >
+                            --
+                        </div>
+
+                        <div class="institution-title">
+                            <h1 id="institutionName">
+                                Carregando instituição...
+                            </h1>
+
+                            <p class="institution-year" id="institutionYear">
+                                Fundação: --
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CONTEÚDO -->
+        <section class="institution-content">
+            <div class="container institution-layout">
+
+                <div class="institution-details">
+
+                    <!-- SOBRE -->
+                    <div class="detail-card">
+
+                        <h2>Sobre a instituição</h2>
+
+                        <p id="institutionAbout">
+                            Carregando informações...
+                        </p>
+
+                        <div id="institutionProfileContainer">
+                            <h3>Estilo de ensino</h3>
+
+                            <p id="institutionProfile">
+                                Carregando perfil...
+                            </p>
+                        </div>
+
+                        <div id="institutionSiteContainer" hidden>
+                        </div>
+
+                    </div>
+
+                    <!-- DESTINOS -->
+                    <div class="detail-card">
+
+                        <h2>Países onde está presente</h2>
+
+                        <div class="country-list" id="countryList"></div>
+
+                    </div>
+
+                    <!-- CURSOS -->
+                    <div class="detail-card">
+
+                        <h2>Cursos oferecidos</h2>
+
+                        <div class="course-list" id="courseList"></div>
+
+                    </div>
+
+                    <!-- DOCUMENTOS -->
+                    <div class="detail-card">
+
+                        <h2>Documentos exigidos</h2>
+
+                        <p class="section-description">
+                            Confira os documentos necessários para os programas
+                            oferecidos pela instituição.
+                        </p>
+
+                        <div id="documentsList">
+                            Carregando documentos...
+                        </div>
+
+                    </div>
+
+                    <!-- AVALIAÇÕES -->
+                    <div class="detail-card reviews-section">
+
+                        <div class="reviews-heading">
+                            <div>
+                                <h2>Compartilhe sua experiência</h2>
+                            </div>
+
+                            <button
+                                type="button"
+                                class="btn-primary"
+                                id="openReviewButton"
+                            >
+                                + Avaliar instituição
+                            </button>
+                        </div>
+
+                        <!-- FORMULÁRIO -->
+                        <div
+                            class="review-form-container"
+                            id="reviewFormContainer"
+                            hidden
+                        >
+
+                            <div class="review-form-heading">
+
+                                <h3>Compartilhe sua avaliação</h3>
+
+                                <button
+                                    type="button"
+                                    class="close-form"
+                                    id="closeReviewButton"
+                                    aria-label="Fechar formulário"
+                                >
+                                    ×
+                                </button>
+
+                            </div>
+
+                            <form id="reviewForm">
+
+                                <!-- NOME DO AVALIADOR -->
+                                <div class="form-group">
+
+                                    <label for="reviewerName">
+                                        Nome de quem está avaliando
+                                        <span>*</span>
+                                    </label>
+
+                                    <input
+                                        type="text"
+                                        id="reviewerName"
+                                        name="reviewerName"
+                                        placeholder="Digite seu nome completo"
+                                        minlength="3"
+                                        maxlength="100"
+                                        autocomplete="name"
+                                        required
+                                    >
+
+                                </div>
+
+                                <!-- UNIDADE -->
+                                <div class="form-group">
+
+                                    <label for="storeSelect">
+                                        Qual unidade está avaliando?
+                                        <span>*</span>
+                                    </label>
+
+                                    <select id="storeSelect" required>
+                                        <option value="">
+                                            Selecione uma unidade
+                                        </option>
+                                    </select>
+
+                                </div>
+
+                                <!-- NOTA -->
+                                <div class="form-group">
+
+                                    <label>
+                                        Qual nota você atribui à instituição?
+                                        <span>*</span>
+                                    </label>
+
+                                    <div
+                                        class="star-rating"
+                                        id="starRating"
+                                        role="group"
+                                        aria-label="Selecione uma nota de uma a cinco estrelas"
+                                    >
+                                        <button type="button" data-rating="1" aria-label="1 estrela">★</button>
+                                        <button type="button" data-rating="2" aria-label="2 estrelas">★</button>
+                                        <button type="button" data-rating="3" aria-label="3 estrelas">★</button>
+                                        <button type="button" data-rating="4" aria-label="4 estrelas">★</button>
+                                        <button type="button" data-rating="5" aria-label="5 estrelas">★</button>
+                                    </div>
+
+                                    <input
+                                        type="hidden"
+                                        id="reviewRating"
+                                        required
+                                    >
+
+                                    <small id="ratingMessage">
+                                        Selecione de 1 a 5 estrelas.
+                                    </small>
+
+                                </div>
+
+                                <!-- COMENTÁRIO -->
+                                <div class="form-group">
+
+                                    <label for="reviewComment">
+                                        Escreva seu comentário
+                                        <span>*</span>
+                                    </label>
+
+                                    <textarea
+                                        id="reviewComment"
+                                        rows="5"
+                                        minlength="10"
+                                        maxlength="1000"
+                                        placeholder="Conte como foi sua experiência com a instituição..."
+                                        required
+                                    ></textarea>
+
+                                    <small>
+                                        Mínimo de 10 caracteres.
+                                    </small>
+
+                                </div>
+
+                                <!-- BOTÕES -->
+                                <div class="form-actions">
+
+                                    <button
+                                        type="button"
+                                        class="btn-cancel"
+                                        id="cancelReviewButton"
+                                    >
+                                        Cancelar
+                                    </button>
+
+                                    <button
+                                        type="submit"
+                                        class="btn-primary"
+                                        id="submitReviewButton"
+                                    >
+                                        Enviar avaliação
+                                    </button>
+
+                                </div>
+
+                                <p
+                                    class="form-message"
+                                    id="formMessage"
+                                    role="status"
+                                    aria-live="polite"
+                                ></p>
+
+                            </form>
+
+                        </div>
+
+                        <!-- LISTA DE AVALIAÇÕES -->
+                        <div class="reviews-list" id="reviewsList">
+                            Carregando avaliações...
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- BARRA LATERAL -->
+                <aside class="institution-sidebar">
+
+                    <div class="sidebar-card">
+
+                        <h3>Links úteis</h3>
+
+                        <div id="usefulLinks">
+                            Carregando links...
+                        </div>
+
+                    </div>
+
+                </aside>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-config.js"></script>
+    <script src="instituicao.js"></script>
+
+</body>
+</html>

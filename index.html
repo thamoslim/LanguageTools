@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Intercâmbio | Encontre sua instituição</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <div class="container header-content">
+
+            <a href="index.html" class="logo">
+                <img
+                    src="https://staticcontent.experimento.com.br/images/icon_apple_touch.svg"
+                    alt="IdiomasMatch"
+                    class="logo-img"
+                >
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Abrir menu"
+                aria-expanded="false"
+                type="button"
+            >
+                ☰
+            </button>
+
+            <nav class="nav" id="nav">
+                <a href="#instituicoes">Instituições</a>
+                
+            </nav>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <section class="search-section" id="instituicoes">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <h2>Encontre a melhor opção para o seu cliente</h2>
+
+                    <p>
+                        Consulte a Intranet e o SGE.
+                    </p>
+
+                </div>
+
+                <!-- FILTROS -->
+
+                <div class="filters">
+
+                    <div class="search-box">
+
+                        <label for="searchInput">Pesquisar</label>
+
+                        <input
+                            type="text"
+                            id="searchInput"
+                            placeholder="Nome, curso ou palavra-chave..."
+                        >
+
+                    </div>
+
+                    <div class="filter-box">
+
+                        <label for="destinationFilter">Destino</label>
+
+                        <select id="destinationFilter">
+
+                            <option value="">Todos os destinos</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="filter-box">
+
+                        <label for="courseFilter">Curso</label>
+
+                        <select id="courseFilter">
+
+                            <option value="">Todos os cursos</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+                <!-- RESULTADOS -->
+
+                <div class="results-header">
+
+                    <h3>Instituições disponíveis</h3>
+
+                    <span id="resultsCount">
+                        Carregando instituições...
+                    </span>
+
+                </div>
+
+                <div
+                    class="institutions-grid"
+                    id="institutionsGrid"
+                >
+                    <!-- Cards carregados pelo Supabase -->
+                </div>
+
+                <p
+                    class="no-results"
+                    id="noResults"
+                    hidden
+                >
+                    Nenhuma instituição encontrada.
+                    Tente alterar os filtros.
+                </p>
+
+                <p
+                    id="loadingMessage"
+                    role="status"
+                >
+                    Carregando instituições...
+                </p>
+
+                <p
+                    id="errorMessage"
+                    role="alert"
+                    hidden
+                ></p>
+
+            </div>
+
+        </section>
+
+        <section class="about-section" id="sobre">
+
+            <div class="container about-content">
+
+                <h2>CONSULTE O TIME DE IDIOMAS</h2>
+
+                <p>
+                    Esse é um material de apoio, sempre consulte a Intranet e o SGE.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <div class="container">
+
+        </div>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-config.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,732 @@
+
+/* =====================================
+   PÁGINA DA INSTITUIÇÃO
+===================================== */
+
+
+/* BANNER */
+
+.institution-banner {
+    background: var(--primary-light);
+    padding: 45px 0 55px;
+}
+
+.back-link {
+    display: inline-block;
+    color: var(--text-secondary);
+    text-decoration: none;
+    font-size: 14px;
+    margin-bottom: 35px;
+}
+
+.back-link:hover {
+    color: var(--primary-color);
+}
+
+.institution-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.institution-main {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+
+/* LOGO DA INSTITUIÇÃO */
+
+.institution-logo-large {
+    width: 230px;
+    height: 180px;
+    flex-shrink: 0;
+
+    background: var(--background-color);
+    color: var(--primary-dark);
+
+    border-radius: 15px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+
+    overflow: hidden;
+
+    font-size: 35px;
+    font-weight: bold;
+
+    box-shadow: var(--shadow-light);
+}
+
+.institution-logo-large img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+
+    object-fit: contain;
+    object-position: center;
+}
+
+
+/* NOME E FUNDAÇÃO DA INSTITUIÇÃO */
+
+.institution-title {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.institution-label {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: var(--primary-dark);
+}
+
+.institution-main h1 {
+    font-size: 34px;
+    margin: 5px 0;
+    line-height: 1.2;
+}
+
+.institution-main p {
+    color: var(--text-muted);
+    font-size: 14px;
+    margin: 0;
+}
+
+.institution-year {
+    color: var(--text-muted);
+    font-size: 13px !important;
+    margin: 0;
+    line-height: 1.5;
+}
+
+
+/* NOTA PRINCIPAL */
+
+.institution-rating-box {
+    background: var(--background-color);
+    border-radius: 12px;
+    padding: 18px 28px;
+    min-width: 155px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.rating-number {
+    font-size: 35px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.rating-stars {
+    color: var(--secondary-color);
+    letter-spacing: 3px;
+    font-size: 18px;
+}
+
+.rating-total {
+    color: var(--text-muted);
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+
+/* =====================================
+   CONTEÚDO
+===================================== */
+
+.institution-content {
+    padding: 55px 0;
+}
+
+.institution-layout {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 25px;
+    align-items: start;
+}
+
+.institution-details {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.detail-card {
+    background: var(--background-color);
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    padding: 27px;
+}
+
+.detail-card h2 {
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.detail-card > p {
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+.section-description {
+    margin-bottom: 18px;
+}
+
+
+/* =====================================
+   FUNDAÇÃO
+===================================== */
+
+.foundation-info {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border-color);
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.info-icon {
+    font-size: 25px;
+}
+
+.info-item small {
+    display: block;
+    color: var(--text-muted);
+    font-size: 12px;
+}
+
+.info-item strong {
+    font-size: 15px;
+}
+
+
+/* =====================================
+   PAÍSES
+===================================== */
+
+.country-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    color: var(--text-muted);
+}
+
+.country-tag {
+    background: var(--primary-light);
+    color: var(--text-muted);
+    padding: 9px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+/* =====================================
+   CURSOS
+===================================== */
+
+.course-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    color: var(--text-muted);
+}
+
+.course-item {
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 15px;
+    font-size: 14px;
+    font-weight: bold;
+    background: var(--background-color);
+    color: var(--text-muted);
+}
+
+.course-item::before {
+    content: "✓";
+    color: var(--primary-color);
+    margin-right: 9px;
+}
+
+
+/* =====================================
+   COLUNA LATERAL
+===================================== */
+
+.institution-sidebar {
+    position: sticky;
+    top: 95px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.sidebar-card {
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 23px;
+    background: var(--background-color);
+}
+
+.sidebar-card h3 {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+
+/* =====================================
+   LINKS ÚTEIS
+===================================== */
+
+#usefulLinks {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.useful-link-item {
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.useful-link-item:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.useful-link-item a {
+    display: inline-block;
+    color: var(--primary-color);
+    font-size: 13px;
+    font-weight: bold;
+    line-height: 1.5;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+    transition: color 0.2s;
+}
+
+.useful-link-item a:hover {
+    color: var(--primary-dark);
+    text-decoration: underline;
+}
+
+
+/* =====================================
+   AVALIAÇÕES
+===================================== */
+
+.reviews-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.reviews-heading h2 {
+    margin-bottom: 5px;
+}
+
+.reviews-heading .btn-primary {
+    white-space: nowrap;
+    border: none;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+
+/* =====================================
+   FORMULÁRIO EXPANSÍVEL
+===================================== */
+
+.review-form-container {
+    background: var(--background-light);
+    border: 1px solid var(--border-color);
+    border-radius: 9px;
+    padding: 22px;
+    margin-bottom: 25px;
+    animation: expandForm 0.25s ease;
+}
+
+.review-form-container[hidden] {
+    display: none;
+}
+
+@keyframes expandForm {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.review-form-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.review-form-heading h3 {
+    font-size: 18px;
+}
+
+.close-form {
+    border: none;
+    background: none;
+    color: var(--text-muted);
+    font-size: 27px;
+    cursor: pointer;
+}
+
+
+/* =====================================
+   INPUT, SELECT E TEXTAREA
+===================================== */
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 9px;
+}
+
+.form-group label span {
+    color: #d64545;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+
+    border: 1px solid var(--border-input);
+    border-radius: 6px;
+
+    background: var(--background-color);
+    color: var(--text-color);
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+
+    outline: none;
+    box-sizing: border-box;
+
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-group input,
+.form-group select {
+    height: 45px;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+    line-height: 1.5;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--primary-color);
+    box-shadow: var(--focus-shadow);
+}
+
+.form-group small {
+    display: block;
+    color: var(--text-muted);
+    font-size: 12px;
+    margin-top: 7px;
+}
+
+
+/* =====================================
+   ESTRELAS
+===================================== */
+
+.star-rating {
+    display: flex;
+    gap: 5px;
+}
+
+.star-rating button {
+    border: none;
+    background: none;
+    color: #cccccc;
+    font-size: 35px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.star-rating button.active,
+.star-rating button:hover {
+    color: var(--secondary-color);
+}
+
+.star-rating button:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 3px;
+    border-radius: 4px;
+}
+
+
+/* =====================================
+   AÇÕES DO FORMULÁRIO
+===================================== */
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+.form-actions button {
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-cancel {
+    padding: 12px 20px;
+    border: 1px solid var(--border-input);
+    border-radius: 7px;
+    background: var(--background-color);
+    color: var(--text-secondary);
+}
+
+.form-message {
+    font-size: 13px;
+    margin-top: 15px;
+    color: var(--primary-dark);
+}
+
+.form-message.error {
+    color: #c0392b;
+}
+
+
+/* =====================================
+   COMENTÁRIOS PUBLICADOS
+===================================== */
+
+.reviews-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.review-item {
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 18px;
+}
+
+.review-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.review-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.review-author {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.review-store {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.review-date {
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.review-stars {
+    color: var(--secondary-color);
+    font-size: 14px;
+    margin-top: 4px;
+}
+
+.review-text {
+    font-size: 14px;
+    color: var(--text-secondary);
+    overflow-wrap: anywhere;
+}
+
+
+/* =====================================
+   RESPONSIVIDADE - TABLETS
+===================================== */
+
+@media (max-width: 900px) {
+
+    .institution-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .institution-sidebar {
+        position: static;
+        order: -1;
+    }
+
+}
+
+
+/* =====================================
+   RESPONSIVIDADE - CELULARES
+===================================== */
+
+@media (max-width: 600px) {
+
+    .institution-banner {
+        padding: 30px 0 40px;
+    }
+
+    .back-link {
+        margin-bottom: 25px;
+    }
+
+    .institution-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .institution-main {
+        gap: 14px;
+        align-items: flex-start;
+        width: 100%;
+    }
+
+    /* Logo retangular em celulares */
+
+    .institution-logo-large {
+        width: 120px;
+        height: 90px;
+        flex-shrink: 0;
+        font-size: 25px;
+        border-radius: 12px;
+    }
+
+    .institution-logo-large img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    .institution-main h1 {
+        font-size: 24px;
+    }
+
+    .institution-main p {
+        font-size: 12px;
+    }
+
+    .institution-year {
+        font-size: 11px !important;
+    }
+
+    .institution-rating-box {
+        width: 100%;
+        flex-direction: row;
+        justify-content: center;
+        gap: 12px;
+        padding: 12px;
+        box-sizing: border-box;
+    }
+
+    .rating-number {
+        font-size: 26px;
+    }
+
+    .rating-stars {
+        font-size: 15px;
+    }
+
+    .rating-total {
+        margin-top: 0;
+    }
+
+    .institution-content {
+        padding: 30px 0;
+    }
+
+    .institution-details {
+        gap: 18px;
+    }
+
+    .detail-card {
+        padding: 19px;
+    }
+
+    .detail-card h2 {
+        font-size: 19px;
+    }
+
+    .course-list {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar-card {
+        padding: 19px;
+    }
+
+    .reviews-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .reviews-heading .btn-primary {
+        width: 100%;
+        text-align: center;
+    }
+
+    .review-form-container {
+        padding: 16px;
+    }
+
+    .form-actions {
+        flex-direction: column-reverse;
+    }
+
+    .form-actions button {
+        width: 100%;
+    }
+
+    .review-top {
+        flex-direction: column;
+    }
+
+}
