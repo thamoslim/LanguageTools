@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Destaques | InterMatch</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="destaques.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="header">
+
+        <div class="container header-content">
+
+            <a href="index.html" class="logo">
+                <img
+                    src="https://staticcontent.experimento.com.br/images/icon_apple_touch.svg"
+                    alt="IdiomasMatch"
+                    class="logo-img"
+                >
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Abrir menu"
+                aria-expanded="false"
+                type="button"
+            >
+                ☰
+            </button>
+
+            <nav class="nav" id="nav">
+                <a href="index.html#instituicoes">Instituições</a>
+                <a href="destaques.html" class="active">Destaques</a>
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- APRESENTAÇÃO -->
+
+
+        <!-- PROMOÇÕES -->
+        <section class="highlights-section">
+
+            <div class="container">
+
+                <div class="highlights-heading">
+
+                    <div>
+                        <span class="section-label">OPORTUNIDADES</span>
+                        <h2>Promoções em destaque</h2>
+                        <p>
+                            Confira as condições especiais oferecidas
+                            pelas instituições.
+                        </p>
+                    </div>
+
+                </div>
+
+                <p
+                    class="highlights-loading"
+                    id="promocoesLoading"
+                    role="status"
+                >
+                    Carregando promoções...
+                </p>
+
+                <p
+                    class="highlights-error"
+                    id="promocoesError"
+                    role="alert"
+                    hidden
+                ></p>
+
+                <div
+                    class="promotions-grid"
+                    id="promocoesGrid"
+                >
+                    <!-- Promoções carregadas pelo Supabase -->
+                </div>
+
+                <p
+                    class="highlights-empty"
+                    id="promocoesEmpty"
+                    hidden
+                >
+                    Não há promoções vigentes no momento.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- RECADOS -->
+        <section class="announcements-section">
+
+            <div class="container">
+
+                <div class="highlights-heading">
+
+                    <div>
+                        <span class="section-label">FIQUE POR DENTRO</span>
+                        <h2>Recados importantes</h2>
+                        <p>
+                            Comunicados, treinamentos e informações
+                            importantes para o dia a dia.
+                        </p>
+                    </div>
+
+                </div>
+
+                <p
+                    class="highlights-loading"
+                    id="recadosLoading"
+                    role="status"
+                >
+                    Carregando recados...
+                </p>
+
+                <p
+                    class="highlights-error"
+                    id="recadosError"
+                    role="alert"
+                    hidden
+                ></p>
+
+                <div
+                    class="announcements-list"
+                    id="recadosList"
+                >
+                    <!-- Recados carregados pelo Supabase -->
+                </div>
+
+                <p
+                    class="highlights-empty"
+                    id="recadosEmpty"
+                    hidden
+                >
+                    Não há recados publicados no momento.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+
+        <div class="container">
+
+        </div>
+
+    </footer>
+
+
+    <!-- SCRIPTS -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-config.js"></script>
+    <script src="destaques.js"></script>
+
+</body>
+
+</html>
